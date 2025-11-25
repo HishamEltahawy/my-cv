@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" itemscope itemtype="http://schema.org/Person">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hisham Ahmed Mohamed - Professional CV</title>
+    <style>
+        /* Base Styles */
+        :root {
+            --primary-color: #2c3e50;
+            --border-color: #ddd;
+            --spacing-sm: 0.5rem;
+            --spacing-md: 1rem;
+            --spacing-lg: 1.5rem;
+            --border-radius: 4px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #000;
+            background-color: #fff;
+            padding: var(--spacing-md);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-md);
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: var(--spacing-sm);
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-top: var(--spacing-lg);
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            margin-top: var(--spacing-md);
+        }
+
+        /* Header Section */
+        .header {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+            padding-bottom: var(--spacing-md);
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .name {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .job-title {
+            font-size: 1.3rem;
+            color: #666;
+            margin-bottom: var(--spacing-md);
+            font-style: italic;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: var(--spacing-lg);
+            font-size: 0.9rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+        }
+
+        /* Section Styles */
+        .section {
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: var(--spacing-sm);
+            margin-bottom: var(--spacing-md);
+        }
+
+        /* Summary Section */
+        .summary {
+            text-align: justify;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* Skills Section */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-lg);
+        }
+
+        .skill-category {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .skill-category h3 {
+            font-size: 1.1rem;
+            margin-bottom: var(--spacing-sm);
+            color: var(--primary-color);
+        }
+
+        .skill-items {
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        /* Experience & Education Sections */
+        .experience-item, .education-item, .project-item, .certification-item {
+            margin-bottom: var(--spacing-lg);
+            padding: var(--spacing-md);
+            border-left: 3px solid var(--primary-color);
+            background-color: #f9f9f9;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .item-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .item-subtitle {
+            color: #666;
+            font-style: italic;
+            margin-left: var(--spacing-sm);
+        }
+
+        .item-dates {
+            color: #666;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        .employment-type {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .tech-stack {
+            font-style: italic;
+            color: #666;
+            margin: var(--spacing-sm) 0;
+            font-size: 0.9rem;
+            padding: var(--spacing-sm);
+            background-color: #fff;
+            border-radius: var(--border-radius);
+        }
+
+        .responsibilities, .project-description {
+            margin-top: var(--spacing-md);
+        }
+
+        .responsibilities ul, .project-description ul {
+            padding-left: var(--spacing-lg);
+        }
+
+        .responsibilities li, .project-description li {
+            margin-bottom: var(--spacing-sm);
+            font-size: 0.9rem;
+        }
+
+        /* Projects Section */
+        .project-item {
+            border-left-color: #3498db;
+        }
+
+        /* Education Section */
+        .education-item {
+            border-left-color: #27ae60;
+        }
+
+        .gpa {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        /* Certifications Section */
+        .certification-item {
+            border-left-color: #e74c3c;
+        }
+
+        /* Languages Section */
+        .languages-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-lg);
+        }
+
+        .language-item {
+            font-size: 0.9rem;
+            padding: var(--spacing-sm);
+            background-color: #f9f9f9;
+            border-radius: var(--border-radius);
+        }
+
+        /* Links */
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                padding: 0;
+                font-size: 12pt;
+                line-height: 1.4;
+                max-width: none;
+            }
+
+            .section {
+                margin-bottom: 1rem;
+            }
+
+            .name {
+                font-size: 18pt;
+            }
+
+            .job-title {
+                font-size: 14pt;
+            }
+
+            .section-title {
+                font-size: 14pt;
+                margin-bottom: 0.5rem;
+            }
+
+            .experience-item, .education-item, .project-item, .certification-item {
+                margin-bottom: 1rem;
+                padding: 0.5rem;
+                border-left: 2pt solid var(--primary-color);
+                background-color: transparent;
+                page-break-inside: avoid;
+            }
+
+            .item-header {
+                margin-bottom: 0.25rem;
+            }
+
+            .item-title {
+                font-size: 11pt;
+            }
+
+            .item-dates {
+                font-size: 10pt;
+            }
+
+            .tech-stack {
+                font-size: 10pt;
+                padding: 0.25rem;
+                background-color: transparent;
+            }
+
+            .responsibilities li, .project-description li {
+                margin-bottom: 0.25rem;
+                font-size: 10pt;
+            }
+
+            .skills-list {
+                gap: 1rem;
+            }
+
+            .skill-category {
+                min-width: 45%;
+            }
+
+            .skill-category h3 {
+                font-size: 11pt;
+            }
+
+            .skill-items {
+                font-size: 10pt;
+            }
+
+            /* Remove links styling for print */
+            a {
+                color: inherit;
+                text-decoration: none;
+            }
+
+            /* Ensure good page breaks */
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+
+        @page {
+            margin: 0.5in;
+            size: A4;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header" itemprop="name">
+        <h1 class="name">Hisham Ahmed Mohamed</h1>
+        <div class="job-title" itemprop="jobTitle">Junior Software Engineer</div>
+        <div class="contact-info">
+            <div class="contact-item" itemprop="email">hishameltahawy555@gmail.com</div>
+            <div class="contact-item" itemprop="telephone">+20 1064476590</div>
+            <div class="contact-item" itemprop="homeLocation">Assiut, Egypt</div>
+            
+            <div class="contact-item">GitHub: <a href="https://github.com/HishamEltahawy">https://github.com/HishamEltahawy</a></div>
+            
+            
+            <div class="contact-item">LinkedIn: <a href="https://www.linkedin.com/in/hisham-ahmed-976535192/">https://www.linkedin.com/in/hisham-ahmed-976535192/</a></div>
+            
+            
+            <div class="contact-item">Portfolio: <a href="https://hishameltahawy.github.io/hishamahmed1/">https://hishameltahawy.github.io/hishamahmed1/</a></div>
+            
+        </div>
+    </header>
+
+    <!-- Professional Summary -->
+    <section class="section">
+        <h2 class="section-title">Professional Summary</h2>
+        <div class="summary">
+            Python Developer with 2 years of experience in Django, Odoo, and full-stack web development. Skilled in SQL, PostgreSQL, MySQL, PySide6, HTML, CSS, JavaScript, React, Tailwind, Docker, CI/CD pipelines, and Git/GitHub. Experienced in building scalable applications, data analysis, and collaborating in agile teams to deliver high-quality software solutions..
+        </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-list">
+            
+            <div class="skill-category">
+                <h3>Programming Languages</h3>
+                <div class="skill-items">JavaScript, Python, TypeScript, SQL</div>
+            </div>
+            
+
+            
+            <div class="skill-category">
+                <h3>Frameworks & Libraries</h3>
+                <div class="skill-items">React, Node.js, Express, Django, FastApi, Pyside6</div>
+            </div>
+            
+
+            
+            <div class="skill-category">
+                <h3>Databases</h3>
+                <div class="skill-items">MySQL, PostgreSQL, MongoDB, Redis</div>
+            </div>
+            
+
+            
+            <div class="skill-category">
+                <h3>Cloud & DevOps</h3>
+                <div class="skill-items">AWS, Docker, CI/CD</div>
+            </div>
+            
+
+            
+            <div class="skill-category">
+                <h3>Testing & QA</h3>
+                <div class="skill-items">Selenium, pytest, Mock</div>
+            </div>
+            
+
+            
+            <div class="skill-category">
+                <h3>Other Skills</h3>
+                <div class="skill-items">Git, REST APIs,  Agile/Scrum, Linux</div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="section">
+        <h2 class="section-title">Work Experience</h2>
+        
+        <div class="experience-item">
+            <div class="item-header">
+                <div>
+                    <span class="item-title">HR personnel</span>
+                    <span class="item-subtitle">| Smart City International School</span>
+                </div>
+                <div class="item-dates">
+                    2025-06 - 2025-10
+                </div>
+            </div>
+            <div class="employment-type">Full-time</div>
+            
+            <div class="tech-stack">Tech Stack: Python, Django, Pyside6, Excel, PostgresSql</div>
+            
+            
+            <div class="responsibilities">
+                <ul>
+                    
+                        
+                    
+                        
+                        <li>Developed and maintained Erp system for School</li>
+                        
+                    
+                        
+                        <li>Implemented new features and optimized performance</li>
+                        
+                    
+                        
+                        <li>Collect Data and analysis it to get advanced reports for employees and enterprise</li>
+                        
+                    
+                </ul>
+            </div>
+            
+        </div>
+        
+    </section>
+
+    <!-- Projects -->
+    <section class="section">
+        <h2 class="section-title">Projects</h2>
+        
+        <div class="project-item">
+            <div class="item-header">
+                <div>
+                    <span class="item-title">Net-Eg-Salary-Calculator</span>
+                    
+                    <span class="item-subtitle">| <a href="https://github.com/HishamEltahawy/gross-net-salary">View Project</a></span>
+                    
+                </div>
+            </div>
+            
+            <div class="tech-stack">Tech Stack: Python, Pyside6</div>
+            
+            
+            <div class="project-description">
+                <ul>
+                    
+                        
+                    
+                        
+                        <li>Built a Desktop Application for calculation Net employees egyption salary.</li>
+                        
+                    
+                        
+                        <li>Getting Gross Salary from Net And vice versa.</li>
+                        
+                    
+                        
+                        <li>Calculate all deductions affect on salary</li>
+                        
+                    
+                </ul>
+            </div>
+            
+        </div>
+        
+        <div class="project-item">
+            <div class="item-header">
+                <div>
+                    <span class="item-title">Auto-Windows-Shatdown</span>
+                    
+                    <span class="item-subtitle">| <a href="https://github.com/HishamEltahawy/auto-windows-shutdown">View Project</a></span>
+                    
+                </div>
+            </div>
+            
+            <div class="tech-stack">Tech Stack: Python, Tkinter</div>
+            
+            
+            <div class="project-description">
+                <ul>
+                    
+                        
+                    
+                        
+                        <li>A Python-based utility that automatically shuts down a Windows PC after              a specified time or at a scheduled interval. The project demonstrates practical skills in Python scripting,                automation, and system task management. Features include customizable shutdown timers, easy configuration,                  and efficient resource usage. Ideal for automating repetitive shutdown tasks and improving workflow efficiency.</li>
+                        
+                    
+                </ul>
+            </div>
+            
+        </div>
+        
+    </section>
+
+    <!-- Education -->
+    <section class="section">
+        <h2 class="section-title">Education</h2>
+        
+        <div class="education-item">
+            <div class="item-header">
+                <div>
+                    <span class="item-title">Your Degree (Bachelor's Faculity of Commerce)</span>
+                    <span class="item-subtitle">| Assiut University</span>
+                </div>
+                <div class="item-dates">
+                    2017-09 - 2021-05
+                </div>
+            </div>
+            
+            <div class="gpa">GPA: 2.86/4.0</div>
+            
+        </div>
+        
+    </section>
+
+    <!-- Certifications -->
+    <section class="section">
+        <h2 class="section-title">Certifications</h2>
+        
+        <div class="certification-item">
+            <div class="item-header">
+                <div>
+                    <span class="item-title">Ubuntu_Course_Certificate</span>
+                    <span class="item-subtitle">| ministry of communications and information technology</span>
+                </div>
+                
+                <div class="item-dates">2025-05</div>
+                
+            </div>
+        </div>
+        
+        <div class="certification-item">
+            <div class="item-header">
+                <div>
+                    <span class="item-title">Essentials of ChatGPT</span>
+                    <span class="item-subtitle">| Elmadrasa</span>
+                </div>
+                
+                <div class="item-dates">2024-11</div>
+                
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Languages -->
+    <section class="section">
+        <h2 class="section-title">Languages</h2>
+        <div class="languages-list">
+            
+            <div class="language-item">
+                <strong>Arabic:</strong> Fluent
+            </div>
+            
+            <div class="language-item">
+                <strong>English:</strong> Excellent
+            </div>
+            
+        </div>
+    </section>
+</body>
+</html>
